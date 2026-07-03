@@ -1,0 +1,67 @@
+.not-found {
+    max-width: 700px;
+    margin: 100px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.not-found h1 {
+    font-size: 7rem;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.not-found h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.not-found p {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.not-found button {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.not-found button:hover {
+    background-color: #1d4ed8;
+}
+
+.not-found button:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+    .not-found {
+        margin: 60px auto;
+        padding: 20px;
+    }
+
+    .not-found h1 {
+        font-size: 5rem;
+    }
+
+    .not-found h2 {
+        font-size: 1.6rem;
+    }
+
+    .not-found p {
+        font-size: 1rem;
+    }
+
+    .not-found button {
+        width: 100%;
+    }
+}
